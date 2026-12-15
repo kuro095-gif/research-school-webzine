@@ -313,4 +313,12 @@ setupReader();
 openQuestionFromHash();
 window.addEventListener("hashchange", openQuestionFromHash);
 document.querySelectorAll("[data-print]").forEach(button => button.addEventListener("click", () => window.print()));
+const coverPreview = document.getElementById("guide-cover-preview");
+if (coverPreview?.showModal) {
+  document.querySelector("[data-cover-preview]")?.addEventListener("click", event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    coverPreview.showModal();
+  });
+}
 runSearch();

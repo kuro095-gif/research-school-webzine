@@ -61,10 +61,18 @@
     </section>
     <section class="shell home-main" aria-label="이용 목적별 안내">
       <div class="entry-grid entry-grid--featured" role="group" aria-label="길라잡이 바로가기">
-        <article class="entry-card">
-          <h2>길라잡이 읽기</h2>
-          <p>목차에서 읽을 장을 선택하세요.</p>
-          <a class="entry-link" href="read.html#summary">본문 읽기<span aria-hidden="true">›</span></a>
+        <article class="entry-card entry-card--cover">
+          <a class="cover-preview-link" href="assets/guide-cover.jpg" data-cover-preview>
+            <span class="cover-thumbnail">
+              <img src="assets/guide-cover.jpg" alt="한눈에 파악하는 연구학교 운영 길라잡이 앞표지" width="1869" height="1312" loading="lazy" decoding="async">
+            </span>
+            <span class="cover-preview-label">표지 크게 보기</span>
+          </a>
+          <div class="cover-card-copy">
+            <h2>길라잡이 읽기</h2>
+            <p>목차에서 읽을 장을 선택하세요.</p>
+            <a class="entry-link" href="read.html#summary">본문 읽기<span aria-hidden="true">›</span></a>
+          </div>
         </article>
         <article class="entry-card">
           <h2>원문 PDF</h2>
@@ -95,6 +103,11 @@
       <a href="read.html#summary">길라잡이 목차</a>
     </div>
   </footer>
+  <dialog id="guide-cover-preview" class="link-dialog cover-dialog" aria-labelledby="guide-cover-title">
+    <form method="dialog"><button class="close-button" aria-label="표지 닫기" autofocus>×</button></form>
+    <h2 id="guide-cover-title">길라잡이 펼침 표지</h2>
+    <img src="assets/guide-cover.jpg" alt="왼쪽 뒷표지와 가운데 책등, 오른쪽 앞표지가 함께 보이는 길라잡이 펼침 표지" width="1869" height="1312" loading="lazy" decoding="async">
+  </dialog>
   <dialog id="pdf-info" class="link-dialog" aria-labelledby="pdf-info-title">
     <form method="dialog"><button class="close-button" aria-label="닫기">×</button></form>
     <h2 id="pdf-info-title">원문 PDF</h2>
